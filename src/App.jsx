@@ -136,7 +136,6 @@ export default function App() {
                 ))}
               </div>
               
-              {/* EKLENDİ: Ayırıcı Çizgi */}
               <hr className={`my-2 ${darkMode ? 'border-slate-600' : 'border-gray-200'}`} />
               
               <h3 className={`font-bold text-base md:text-lg mb-3 md:mb-4 ${darkMode ? 'text-white' : 'text-slate-800'}`}>Or Select Dimensions Manually</h3>
@@ -159,7 +158,6 @@ export default function App() {
               <h2 className={`text-xl md:text-2xl font-bold ${darkMode ? 'text-white' : 'text-slate-800'}`}>Step 2: Plan - Assign Weights</h2>
               <p className={`text-base ${darkMode ? 'text-slate-300' : 'text-slate-600'}`}>Assign percentage weights to each selected dimension. Total must equal 100%.</p>
 
-              {/* DEĞİŞİKLİK: Ayrı kutular olarak göstermek için grid layout */}
               <div className="grid grid-cols-1 gap-3 md:gap-4">
                 {selectedChars.map(charId => {
                   const char = QUALITY_CHARACTERISTICS.find(c => c.id === charId);
@@ -201,7 +199,6 @@ export default function App() {
                         <h3 className={`font-bold text-base md:text-lg ${darkMode ? 'text-indigo-400' : 'text-indigo-700'}`}>{char.name}</h3>
                       </div>
                       
-                      {/* DEĞİŞİKLİK: İç metrikler için çizgili liste yapısı (divide-y) */}
                       <div className={`divide-y ${darkMode ? 'divide-slate-600' : 'divide-gray-200'}`}>
                         {char.sub.map(subName => {
                           const metricDef = METRICS[subName];
